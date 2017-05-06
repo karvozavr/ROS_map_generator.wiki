@@ -10,7 +10,7 @@
 
   Resulting map would look like this:
 
-  ![example_1](https://docviewer.yandex.ru/view/175915944/htmlimage?id=dzv-m4phtq2klcqb049vv6u9smjcqfueckizp47d8ovzodsoru7vnqtzatda1glyu8lig5lxhfxy3bwl05l0k189imapoovy9fbkvr&name=image-f296Z6eycrF11UHwjQ.png)
+  ![example_1](https://1.downloader.disk.yandex.ru/disk/bfa3b5e92e5cd2ce066e0ba71f693686affadf6851477e9b89c1fba6dc2c7865/590e5400/Tdh9a4KXp2hZWyppIkXfIqwfKQGNJidOXGbErYctOlUK-VloEq8u5I0JM_FMGbt34npwfGCeFha4c9Rc5bXO8Q%3D%3D?uid=0&filename=My_cool_map.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=22313&hid=2f55bbb942714b92a616015c03d84ffc&media_type=image&tknv=v2&etag=20d5c7ef8eacec7268b20d075a2ee46a)
   
 * You may although specify particular random seed for generator and resolution of the map:
 
