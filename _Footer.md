@@ -1,0 +1,1 @@
+[To the main page](https://github.com/karvozavr/ROS_map_generator/wiki)
