@@ -1,5 +1,5 @@
 ### Command line arguments:
-`./map_generator` 
+You may run `./map_generator` with flags: 
 
 * `-h [ --help ]`          print usage message
 
