@@ -30,7 +30,7 @@
 * Following command will put yor map as two files `my_cool_map.pgm` and `my_cool_map.yaml` under the 
 `~/Documents/ROS_maps/` directory.
 
-    `#./map_generator -c 200 -s 0.35 --min-size 3 --max-size 7 --corridor-width 1.3 --name "my_cool_map" -d ~/Documents/ROS_maps/` 
+    `./map_generator -c 200 -s 0.35 --min-size 3 --max-size 7 --corridor-width 1.3 --name "my_cool_map" -d ~/Documents/ROS_maps/` 
 
   Resulting map would look like this:
 
