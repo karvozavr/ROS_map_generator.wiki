@@ -1,27 +1,27 @@
 ### Command line arguments:
 `./map_generator` 
 
-`-h [ --help ]`          print usage message
+* `-h [ --help ]`          print usage message
 
-  `-o [ --obstacles ]`      generate obstacles inside rooms (false by default)
+*  `-o [ --obstacles ]`      generate obstacles inside rooms (false by default)
 
-  `-c [ --complexity ] arg` complexity of environment (aka number of rooms)
+*  `-c [ --complexity ] arg` complexity of environment (aka number of rooms)
 
-  `-r [ --resolution ] arg` resolution of the map: meters per pixel (0.05 by default)
+*  `-r [ --resolution ] arg` resolution of the map: meters per pixel (0.05 by default)
 
-  `-s [ --robot-size ] arg` size of the robot in meters
+*  `-s [ --robot-size ] arg` size of the robot in meters
 
-  `--min-size arg`          minimal possible size of a room
+*  `--min-size arg`          minimal possible size of a room
 
-  `--max-size arg`          maximal possible size of a room
+*  `--max-size arg`          maximal possible size of a room
 
-  `--corridor-width arg `   corridor width (should be greater than robot size)
+*  `--corridor-width arg `   corridor width (should be greater than robot size)
 
-  `-d [ --output-dir ] arg` output file directory
+*  `-d [ --output-dir ] arg` output file directory
 
-  `-n [ --name ] arg`       output file name
+*  `-n [ --name ] arg`       output file name
 
-  `--random-seed arg`       seed for pseudo-random number generation
+*  `--random-seed arg`       seed for pseudo-random number generation
 
 
 ***
